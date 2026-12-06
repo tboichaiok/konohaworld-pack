@@ -1,0 +1,419 @@
+{
+  "version": "1.1.3",
+  "forgeVersion": "14.23.5.2860",
+  "enabledResourcePacks": [
+    "Faithful-32x-1.12.2.zip"
+  ],
+  "files": [
+    {
+      "path": "mods/[1.12][Forge] RPG-HUD-3.8.1.jar",
+      "sha256": "349031a6a191f72a8a24c91ddbebcebee61483f1523e9f0d2c56f2e87da932fb",
+      "size": 200491
+    },
+    {
+      "path": "mods/AttributeFix-Forge-1.12.2-1.0.12.jar",
+      "sha256": "e152c6e45a13efcee7eb8786aa1cd2ca0a146ab203c8e0d4700c5c7b124cf1dd",
+      "size": 4525
+    },
+    {
+      "path": "mods/Clumps-3.1.2.jar",
+      "sha256": "f3ce670e0087f4c6b770fd05ae5c3dfd8462f74c62397932ea72954d1c6c8df4",
+      "size": 13792
+    },
+    {
+      "path": "mods/CosmeticArmorReworked-1.12.2-v5a.jar",
+      "sha256": "a1dac96cf2168015255f4cad8748e8b969e99bd0919e9cb78deb9198ee9753e8",
+      "size": 72111
+    },
+    {
+      "path": "mods/CreativeCore_v1.10.71_mc1.12.2.jar",
+      "sha256": "b0ef34ec816fa91451f8d4b62c016c159ab3559d6f75870790d1215943f009d5",
+      "size": 1321137
+    },
+    {
+      "path": "mods/ctm-mc1.12.2-1.0.2.31.jar",
+      "sha256": "433f441dc9c0aa75a4168df832900720ddadac1f22cc3bba4e4f25ca789b268b",
+      "size": 199045
+    },
+    {
+      "path": "mods/CustomNPCs_1.12.2-05Jun21snapshot_4.jar",
+      "sha256": "2d548657d34d4941cdf0860f3505b2283226be5d6de62f1204fe78c6459693b4",
+      "size": 9895729
+    },
+    {
+      "path": "mods/CustomSkinLoader_Universal-15.1.jar",
+      "sha256": "c8769a38b3cc1da2a7b2f5827d1a53a24cd1ef6d0784b1eb545569f5882a2ffb",
+      "size": 222917
+    },
+    {
+      "path": "mods/fancymenu_forge_2.14.9_MC_1.12-1.12.2.jar",
+      "sha256": "a803fe18e69f4df03de1b296f8d3c19848d2424f3435cc5e0ecd481436d5094f",
+      "size": 1260832
+    },
+    {
+      "path": "mods/forgelin-continuous-2.0.0.1.jar",
+      "sha256": "7444c89620e32629dfe88ed5afe1fc8a03b98299d6e7134dee34aa784fe6b3f8",
+      "size": 7056006
+    },
+    {
+      "path": "mods/future-mc-0.2.21.jar",
+      "sha256": "e1e6ec0397ae0479ad1d42557a03b97f9a159628f83829bb5ceab4822af978be",
+      "size": 19985643
+    },
+    {
+      "path": "mods/jei_1.12.2-4.16.1.1013.jar",
+      "sha256": "52d0782ad805c20b1061711faa64a5fdc4640639738f7cedb1e5b0be46fc8685",
+      "size": 655406
+    },
+    {
+      "path": "mods/journeymap-1.12.2-5.7.0.jar",
+      "sha256": "e885edf25a43cb279263df056a56082d99e01b3827d20d54ba93c04541efc389",
+      "size": 6990613
+    },
+    {
+      "path": "mods/kabutoaddon 7.1.8.4.jar",
+      "sha256": "ee0b8968f7333c63bd51878b1415913a9f8587654d763ad9f50856db10511c15",
+      "size": 4229369
+    },
+    {
+      "path": "mods/Konkrete 1.6.1 MC 1.12-1.12.2.jar",
+      "sha256": "5b412639b99dea3dbc7311cd4bdcf310dbdfd8e9c6eba4f2abe839c261aa0c7a",
+      "size": 618150
+    },
+    {
+      "path": "mods/KonohaWorld.jar",
+      "sha256": "4efb870a378eacb5063238d1080e1b3554c3775892388adc0519f4043e93cbf2",
+      "size": 31124450
+    },
+    {
+      "path": "mods/latest_naruto_expansion_addon_for_patreon_30_03_2025 (2).jar",
+      "sha256": "0e413f6f50081bcce1466bac3526389bdc0b9246253145f33db3afef47d1931a",
+      "size": 4537237
+    },
+    {
+      "path": "mods/light_blocks_from_1.17(1.0.0_1.12.2).jar",
+      "sha256": "6e1d88f961d2c84b69477494675cd28beaf3c1f231d6c8531658bf890d7de950",
+      "size": 92742
+    },
+    {
+      "path": "mods/LunatriusCore_1.12.2_1.2.0.42_universal.jar",
+      "sha256": "67c5e8d8e975172d838f765040130ea0f73ec7a590b4470217a2f5516fdc652b",
+      "size": 76753
+    },
+    {
+      "path": "mods/malisiscore-1.12.2-6.4.0.jar",
+      "sha256": "8e6b17b7f1b33580b62babd95c508f538c267e2ee5460ca806ecea01618bb5c4",
+      "size": 1857141
+    },
+    {
+      "path": "mods/malisisdoors-1.12.2-7.3.0.jar",
+      "sha256": "d2f453fde73d40cfcde685f5c87c0d11dcc8e8ef31f38439e76a3e7c53809e99",
+      "size": 1741669
+    },
+    {
+      "path": "mods/MixinBootstrap 1.1.0.jar",
+      "sha256": "17c589aad9907d4ba56d578d502afa80aac1ba2fa8677e8b4d06c019c41d7731",
+      "size": 1119478
+    },
+    {
+      "path": "mods/NarutoOriginsMod-1.12.02.jar",
+      "sha256": "3d5026dcf2181103a20568602762c62b2137a29bd1cf4bf5f4ded492ac483c20",
+      "size": 2514469
+    },
+    {
+      "path": "mods/NashornLib.jar",
+      "sha256": "1871b3e6748eebf1cfe79007370c359c0b47b98262cfa9e164589429eb52b5a9",
+      "size": 2074065
+    },
+    {
+      "path": "mods/nbtedit-0.7.jar",
+      "sha256": "38cac813ee82140b4470b0243b8aac1e419e50322b188e7e201cfc0a35e52d67",
+      "size": 61908
+    },
+    {
+      "path": "mods/neat1.4-17.jar",
+      "sha256": "2062c99a371921fb2eb7cf6833d682c05244ca5a527db8f0c36e7f12c8ca1379",
+      "size": 18527
+    },
+    {
+      "path": "mods/OptiFine 1.12.2 HD U G5.jar",
+      "sha256": "4b0d768de357f8498b72a76aaca5510605209e1b074c51e524149a929631b99b",
+      "size": 2457427
+    },
+    {
+      "path": "mods/OreLib-1.12.2-3.6.0.1.jar",
+      "sha256": "4483d8cc2b0334b82b7d0f5bb6354a2020a0e00ce63a48379e8ba5eb7d79eef9",
+      "size": 341728
+    },
+    {
+      "path": "mods/Patchouli-1.0-23.6.jar",
+      "sha256": "8fcceac75c71e0d041db734111200205d03431b7e8646f8209cf2c4de9afef7b",
+      "size": 472464
+    },
+    {
+      "path": "mods/QuestNavBridge-1.12.2-1.0.0.jar",
+      "sha256": "9d1c66ac64a55f9fe3bdbd196bcea5ac089f21e4c83ce31abb3cc79effed7be3",
+      "size": 3106439
+    },
+    {
+      "path": "mods/stg-1.12.2-1.2.3.jar",
+      "sha256": "0ab0cb80822dd58ed83393edff83ac0497e1f12cbf4ceb9dacd963e2a949d2cb",
+      "size": 24024
+    },
+    {
+      "path": "mods/UnknownLibs-1.1.2.jar",
+      "sha256": "b6f6beaf7f44cf06426fede4247cc00f3a6e707b027a443ecc31c559fc164c5a",
+      "size": 28300
+    },
+    {
+      "path": "mods/variedcommodities_1.12.2-31mar23.jar",
+      "sha256": "bb1afc496b25e2afda523ffc02e3883b4f5a8e6c852c6d5818bd2d82afae6016",
+      "size": 1766394
+    },
+    {
+      "path": "config/attributefix.cfg",
+      "sha256": "7746fd84e62cb31c0dd5ef8195145befa73b5e4692d76bafbbc583105d49cdba",
+      "size": 8285
+    },
+    {
+      "path": "config/cosmeticarmorreworked.cfg",
+      "sha256": "2e96bfca7acd8941dd020349e709954ba241feeea6f20d6208b32c0a1aa2ea27",
+      "size": 1438
+    },
+    {
+      "path": "config/creativecore-client.json",
+      "sha256": "73033d7ed64b54f6736ec7f74f428c09c13206dfda43162546191ca6c433c059",
+      "size": 221
+    },
+    {
+      "path": "config/creativecore.json",
+      "sha256": "52c4973688794613332db134f5efb6fbb481456712316c8545174ea67538e369",
+      "size": 274
+    },
+    {
+      "path": "config/ctm.cfg",
+      "sha256": "7ddf0e7cd4bb1dc03e6201ab78a7f73f0e7ac2cbbdb615c44fa72df5db63ca89",
+      "size": 240
+    },
+    {
+      "path": "config/CustomNpcs.cfg",
+      "sha256": "856f718f0792c799d5949a49cb9a7b2d6f07ba80f7cb5e5ae2add2763fe2773a",
+      "size": 1650
+    },
+    {
+      "path": "config/fancymenu/config.txt",
+      "sha256": "9c8849f457b3a4cf2e1a849a7f3f815814a923bdb080f5267e6f86f3bf47853e",
+      "size": 1715
+    },
+    {
+      "path": "config/fancymenu/customizablemenus.txt",
+      "sha256": "535db450a125a856472e38d6c9cd7ed94961e83a9c19fcaab25c6b6ccb515c60",
+      "size": 26
+    },
+    {
+      "path": "config/fancymenu/locals/de_de.local",
+      "sha256": "13485f1d678322a328e798c34f1ff9f7f9c690464d1050e2e7c1ea02b0f49b61",
+      "size": 27376
+    },
+    {
+      "path": "config/fancymenu/locals/en_us.local",
+      "sha256": "b0d171d4b61ec85b02e1f1e30a1cdc299ce5f5236dbad01689606923d99ca4cb",
+      "size": 113824
+    },
+    {
+      "path": "config/fancymenu/locals/pl_pl.local",
+      "sha256": "66d4e9b270d4d92bffd85b13255def475d3ff6c865965deaa700be2ed1b08bc0",
+      "size": 13858
+    },
+    {
+      "path": "config/fancymenu/locals/pt_br.local",
+      "sha256": "0b19fc1d8bd8c86435eb39886116aceb3b4554fa749561fc87be2df0157a134c",
+      "size": 14283
+    },
+    {
+      "path": "config/fancymenu/locals/ru_ru.local",
+      "sha256": "2120cd2e1de7d8ec9ee8d18f24db70645e92042ba55ffbbc68403ecdc8a50fce",
+      "size": 155574
+    },
+    {
+      "path": "config/fancymenu/locals/uk_ua.local",
+      "sha256": "c9a592ff8445f3d8d6a87a59df27e72a67b71afcf0fc03dad27a5ded2f94a780",
+      "size": 147984
+    },
+    {
+      "path": "config/fancymenu/locals/zh_cn.local",
+      "sha256": "50cf30919fd2c7b11f6ce246425d657e3b93dfb919a0b6fe4730dc5d9fee0d2a",
+      "size": 52106
+    },
+    {
+      "path": "config/fancymenu/menu_identifiers.db",
+      "sha256": "003a1c89846741e0eb9475089d4ed653896fd08e0b994667fae452b4ad894a72",
+      "size": 10497
+    },
+    {
+      "path": "config/fancymenu/user_variables.db",
+      "sha256": "d2d55a621e0ca0765db2ffc20084e053b090e9076516e83b88a65b57a6d33557",
+      "size": 40
+    },
+    {
+      "path": "config/forge.cfg",
+      "sha256": "c642d286a0379b2aafd2d282a79239e58d32ac15cc25dfd08bab5747a5d85662",
+      "size": 3955
+    },
+    {
+      "path": "config/forgeChunkLoading.cfg",
+      "sha256": "95b66df0da7df0be35ccbc51ad08962b7ddba14f593f0428096547d67fed2378",
+      "size": 2206
+    },
+    {
+      "path": "config/futuremc/futuremc.cfg",
+      "sha256": "ec288ab6d418bef72db9dc072450ef6174982a6756bf1192a2914ed30986c2f3",
+      "size": 26044
+    },
+    {
+      "path": "config/jei/itemBlacklist.cfg",
+      "sha256": "637bd35a0a3167bbcdef41d09067802c1642fd9d10c91b6570df7e7c1fb3303f",
+      "size": 1001
+    },
+    {
+      "path": "config/jei/jei.cfg",
+      "sha256": "775d705da1464a9d81e8dc7125a4b73300c97d9a2694e379843b62a3666b65ee",
+      "size": 4180
+    },
+    {
+      "path": "config/jei/searchColors.cfg",
+      "sha256": "05dbf0fd4b01503921eccf865cb012fbeed6ae6cfdb45a6fe524c9b78fc5fb0a",
+      "size": 2010
+    },
+    {
+      "path": "config/journeymap_ModInfo.cfg",
+      "sha256": "6b5a860afcdd4b126764a6d9b4a41550ff7b0610418d8424a30dda34fe76487f",
+      "size": 373
+    },
+    {
+      "path": "config/journeymap_server.cfg",
+      "sha256": "bfd7c39f740bf5008fb0dc55e1b140d7436f47c57775f5a0fee9721db56229bc",
+      "size": 633
+    },
+    {
+      "path": "config/kabutoaddon.cfg",
+      "sha256": "3308db54a68775ba04774b53605eaa6a6fe2dde8aa0599f193bd23d67b2fd5fd",
+      "size": 6202
+    },
+    {
+      "path": "config/konkrete/locals/de_de.local",
+      "sha256": "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef",
+      "size": 369
+    },
+    {
+      "path": "config/konkrete/locals/en_us.local",
+      "sha256": "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a",
+      "size": 426
+    },
+    {
+      "path": "config/konkrete/locals/pl_pl.local",
+      "sha256": "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8",
+      "size": 313
+    },
+    {
+      "path": "config/konkrete/locals/pt_br.local",
+      "sha256": "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c",
+      "size": 322
+    },
+    {
+      "path": "config/litematica.json",
+      "sha256": "f50302f5e785411f2776f0fb2c50dd43d5ab11bb0c8c922f12675b5d24d436d9",
+      "size": 26383
+    },
+    {
+      "path": "config/lunatriuscore.cfg",
+      "sha256": "b84215869e85688dfc2e6b8ef1a88e083dca536a2772d7dd5c0defc69210a2cb",
+      "size": 116
+    },
+    {
+      "path": "config/malilib.json",
+      "sha256": "b85bb3b973aa43e0ec0a19687eb09aa6ff71483becf42a2c9b019a5b592ac135",
+      "size": 830
+    },
+    {
+      "path": "config/malisiscore.cfg",
+      "sha256": "ec763215ac6cb1f46bc699783a6df6929484d8686368a3db44f7bcf8c395b2ec",
+      "size": 89
+    },
+    {
+      "path": "config/malisisdoors.cfg",
+      "sha256": "8fe523db3e378ad9d5419873cafa5d862b2d9f2d13ba9304262fe4edb477bcd5",
+      "size": 397
+    },
+    {
+      "path": "config/naruto_origin_clan_rolls.json",
+      "sha256": "d667ce894339db1866a9d3db9fc65e187602391e0da5f273865071b3c0d59bb1",
+      "size": 7838
+    },
+    {
+      "path": "config/naruto_origin_clans.json",
+      "sha256": "87d9836b8aa9b63e35a56dfcb96ebc4ec3768d18364993f694e384377322cb8f",
+      "size": 11501
+    },
+    {
+      "path": "config/narutomod.cfg",
+      "sha256": "6fcef83150fce670ca5b36a46807358dcedb4c7948c4d94f8fdfc857c92035b6",
+      "size": 12670
+    },
+    {
+      "path": "config/NarutoOrigins.cfg",
+      "sha256": "6cec823199949fc864592c5e035f84db444bf8d335d250ae200bd3e1a6c2683f",
+      "size": 8553
+    },
+    {
+      "path": "config/neat.cfg",
+      "sha256": "ef1166d27af18916d5ecce7d4ab53b1509f43d24fbe1e6cd4d5eb1da5c62539c",
+      "size": 960
+    },
+    {
+      "path": "config/orelib.cfg",
+      "sha256": "d7cc1cf84412f9e5127ada9bc8619d017788136105a1cccf0ad5b453a123b358",
+      "size": 622
+    },
+    {
+      "path": "config/patchouli.cfg",
+      "sha256": "e655961a30436fbe4c36caa1f3cc919ab4c2c5313e21e91cf8f9971cf9889237",
+      "size": 1015
+    },
+    {
+      "path": "config/RPG-HUD/settings.cfg",
+      "sha256": "c67e79f25113595363c7e15aafcf3851a6e4e3e2f2880d66ad3e2800c93cf544",
+      "size": 2560
+    },
+    {
+      "path": "config/splash.properties",
+      "sha256": "392332180c8a001a9b901813de4814af9051dd0dd6b1cc13b0805260dd7b2f11",
+      "size": 375
+    },
+    {
+      "path": "config/stg.cfg",
+      "sha256": "4f3878c84b8115515b3385383726e6b8c50bcb977ac6d09152f0c5e661b3b047",
+      "size": 350
+    },
+    {
+      "path": "config/VariedCommodities.cfg",
+      "sha256": "f84189a8e387673006c14ae2710374b146e4ba7f6f8add88e1344b6566358155",
+      "size": 352
+    },
+    {
+      "path": "resourcepacks/Faithful-32x-1.12.2.zip",
+      "sha256": "cb7b211a7a79e6e010fc936094e2b95b44a027f171b927e76703a0645d0c4a86",
+      "size": 4028261
+    },
+    {
+      "path": "resourcepacks/kit start iku pack.zip",
+      "sha256": "8304dd6b17751c39c43a367b3e9216bea11a0221672188f23b0a5d79005f7d30",
+      "size": 14787381
+    },
+    {
+      "path": "resourcepacks/Naruto_Shinobi_Pack_1.12.2.zip",
+      "sha256": "a108c7191505151772fed9e4debf874c71731294922963a6b25d7ae4303d32b3",
+      "size": 1389325
+    }
+  ]
+}
