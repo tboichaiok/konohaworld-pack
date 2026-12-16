@@ -1,5 +1,5 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "forgeVersion": "14.23.5.2860",
   "enabledResourcePacks": [
     "Faithful-32x-1.12.2.zip"
@@ -82,8 +82,8 @@
     },
     {
       "path": "mods/KonohaUI-1.0.0.jar",
-      "sha256": "ef63e3d3d8f55f4c10d47078b6d4a69acea5708b14f70efdbc91b252a1a0679d",
-      "size": 5947014
+      "sha256": "69da94853ab14709da8eca6d226e10b996fd4cbbf2fbedd2a8dea5e7b4df80a2",
+      "size": 4877424
     },
     {
       "path": "mods/KonohaWorld.jar",
