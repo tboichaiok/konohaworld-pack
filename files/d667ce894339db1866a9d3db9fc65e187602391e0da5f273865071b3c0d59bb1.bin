@@ -1,0 +1,542 @@
+{
+  "Uchiha": {
+    "dojutsu": [
+      {
+        "value": "Sharingan",
+        "chance": 1.0
+      }
+    ],
+    "element": [
+      {
+        "value": "fire",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Hyuga": {
+    "dojutsu": [
+      {
+        "value": "Byakugan",
+        "chance": 1.0
+      }
+    ],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Otsutsuki": {
+    "dojutsu": [
+      {
+        "value": "Byakugan",
+        "chance": 0.95
+      },
+      {
+        "value": "Sharingan",
+        "chance": 0.05
+      }
+    ],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Senju": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": [
+      {
+        "value": "Wood",
+        "chance": 0.6
+      }
+    ]
+  },
+  "Uzumaki": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Kaguya": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "shikotsumyaku",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Namikaze": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Yamanaka": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Haruno": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Aburame": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Hatake": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Sarutobi": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Chinoike": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Akimichi": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Inuzuka": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Nara": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Orochimaru": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Kakei": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Amagiri": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Hoshigaki": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Izuno": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Rai": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Kurama": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Shirogane": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Yuki": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Terumi": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "Lava",
+        "chance": 0.5
+      },
+      {
+        "value": "Boil",
+        "chance": 0.5
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Kamikaze": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "Explosion",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Kazesuna": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "Magnet",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Hozuki": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Monkey": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Ghost": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  },
+  "Space": {
+    "dojutsu": [],
+    "element": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "kkg": [
+      {
+        "value": "random",
+        "chance": 1.0
+      }
+    ],
+    "bonusKkg": []
+  }
+}

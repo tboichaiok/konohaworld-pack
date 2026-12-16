@@ -1,0 +1,585 @@
+{
+  "Galaxy": [
+    {
+      "effectName": "minecraft:night_vision",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Senju": [
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Uzumaki": [
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Ant": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Uchiha": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Monkey": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Yamanaka": [
+    {
+      "effectName": "minecraft:night_vision",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Hatake": [
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:saturation",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Tylers-slave": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Akimichi": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:saturation",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Aburame": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:night_vision",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Shirogane": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Hyuga": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Yuji": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Amagiri": [
+    {
+      "effectName": "minecraft:water_breathing",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:jump_boost",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "King": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Kakei": [
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Crooked_Crown": [],
+  "Hoshigaki": [
+    {
+      "effectName": "minecraft:water_breathing",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Sarutobi": [
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Shadow-Monarch": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Kazesuna": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "The-Watchers": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Space": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Namikaze": [
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 3
+    }
+  ],
+  "Inuzuka": [
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:jump_boost",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Nara": [
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:night_vision",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Malamut": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 3
+    }
+  ],
+  "Terumi": [
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "KuroOkami": [
+    {
+      "effectName": "minecraft:night_vision",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 4
+    },
+    {
+      "effectName": "minecraft:water_breathing",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Kurama": [
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Kaguya": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Orochimaru": [
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Yuki": [
+    {
+      "effectName": "minecraft:water_breathing",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:jump_boost",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Hozuki": [
+    {
+      "effectName": "minecraft:water_breathing",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:fire_resistance",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Seiketsu": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Haruno": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "meewe": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 4
+    }
+  ],
+  "Ghost": [
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Izuno": [
+    {
+      "effectName": "minecraft:jump_boost",
+      "duration": 2147483647,
+      "amplifier": 0
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "KokukoHazer": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 3
+    },
+    {
+      "effectName": "minecraft:night_vision",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Chinoike": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Rai": [
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Kamikaze": [
+    {
+      "effectName": "minecraft:speed",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:jump_boost",
+      "duration": 2147483647,
+      "amplifier": 0
+    }
+  ],
+  "Tennyson": [
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Otsutsuki": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ],
+  "Ali": [
+    {
+      "effectName": "minecraft:strength",
+      "duration": 2147483647,
+      "amplifier": 2
+    },
+    {
+      "effectName": "minecraft:resistance",
+      "duration": 2147483647,
+      "amplifier": 1
+    },
+    {
+      "effectName": "minecraft:regeneration",
+      "duration": 2147483647,
+      "amplifier": 1
+    }
+  ]
+}

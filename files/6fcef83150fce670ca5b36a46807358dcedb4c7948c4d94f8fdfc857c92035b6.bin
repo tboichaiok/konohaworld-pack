@@ -1,0 +1,307 @@
+# Configuration file
+
+general {
+    # Whether or not bosses are aggressive on sight
+    B:AGGRESSIVE_BOSSES=false
+
+    # Amaterasu flame on block duration (reference: vanilla fire is 3)
+    I:AMATERASU_BLOCK_DURATION=100
+
+    # If true KG will be auto assigned to players in due time, after 300 ninjaXp reachched.
+    B:AUTO_KEKKEIGENKAI_ASSIGNMENT=true
+
+    # Chakra regeneration rate. 0.006 means 0.6% of your max chakra every 4 seconds
+    D:CHAKRA_REGEN_RATE=0.006000000052154064
+
+    # Disable this to not allow any jutsu scrolls in loot chests
+    B:ENABLE_JUTSU_SCROLLS_IN_LOOTCHESTS=true
+
+    # Itachi's chance to be real (1~100). Lower value means higher chance. 1 means it will be real everytime.
+    I:ITACHI_REAL_CHANCE=10
+
+    # Stupid arms in the back Naruto run animation
+    B:NARUTO_RUN=true
+
+    # Ninja XP gain multiplier (higher value gains NinjaXp faster. default=0.5)
+    D:NINJAXP_MULTIPLIER=0.5
+
+    # If enabled, rinnegan/tenseigan/ems gained without the prerequisite achievements will be removed.
+    B:REMOVE_CHEAT_DOJUTSUS=false
+
+    # If enabled players has a chance of spawning as jinchuriki.
+    B:SPAWN_AS_JINCHURIKI=true
+
+    # If enabled tailed beasts spawn naturally around the world.
+    B:SPAWN_TAILED_BEASTS=true
+
+    # sasori's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_DEIDARA=1
+
+    # Hidan's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_HIDAN=1
+
+    # Itachi's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_ITACHI=1
+
+    # Kisame's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_KISAME=1
+
+    # Konan's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_KONAN=1
+
+    # sasori's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_SASORI=1
+
+    # White zetsu's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_WHITEZETSU=10
+
+    # Zabuza's spawn weight (0~20). 0 to stop spawning.
+    I:SPAWN_WEIGHT_ZABUZA=1
+
+    items {
+        # chakra pills stack size and cooldown time
+        I:MILITARY_RATIONS_BROWN_COOLDOWN=1200
+        I:MILITARY_RATIONS_GOLD_COOLDOWN=2400
+        I:MILITARY_RATIONS_STACKSIZE=3
+    }
+
+    jutsu {
+        # Max range on target entity/block
+        D:AMENOTEJIKARA_MAX_RANGE=48.0
+
+        # Explosive clay explosion size; larger EXPLOSIVE_CLAY_CHARGE_DELAY means slower charge time
+        D:BAKUTON_C1_EXPLOSION_SIZE=4.0
+        D:BAKUTON_C2_EXPLOSION_SIZE=14.0
+        D:BAKUTON_C3_EXPLOSION_DAMAGE=200.0
+        I:BAKUTON_C3_EXPLOSION_RADIUS=32
+        I:BAKUTON_C4_EXPLOSION_DAMAGE_PER_TICK=2
+        I:BAKUTON_C4_EXPLOSION_DAMAGE_TICKS=100
+        D:BAKUTON_C4_EXPLOSION_RADIUS=56.0
+        D:BAKUTON_EXPLOSIVE_CLAY_CHARGE_DELAY=150.0
+        I:BAKUTON_LANDMINE_FIST_STRENGTH_MULITPLIER=20
+        D:BLOOD_CONVERSION_HEALTH_PER_BLOOD=2.0
+        I:BLOOD_CONVERSION_INTERVAL=5
+        I:BLOOD_DRAIN_BLOOD_PER_SECOND=20
+        D:BLOOD_DRAIN_CHAKRA_PER_SECOND=20.0
+        D:BLOOD_DRAIN_DAMAGE_PER_SECOND=50.0
+        D:BLOOD_DRAIN_RANGE=15.0
+        I:BLOOD_SPIKE_BLOOD_COST=10
+        I:BLOOD_SPIKE_COOLDOWN=100
+        D:BLOOD_SPIKE_DAMAGE=150.0
+        D:BLOOD_SPIKE_RANGE=40.0
+
+        # must wait BODY_REPLACEMENT_COOLDOWN ticks before next activation
+        I:BODY_REPLACEMENT_COOLDOWN=200
+
+        # all byakugan users have a BYAKUGAN_BASE_EVASION_CHANCE chance to evade attacks
+        D:BYAKUGAN_BASE_EVASION_CHANCE=0.6000000238418579
+
+        # costs CELLULAR_ACTIVATION_CHAKRA_COST chakra per amount of damage reduced
+        D:CELLULAR_ACTIVATION_CHAKRA_COST=10.0
+
+        # Chakra Enhanced Strength is based on the user's max chakra levels when activated. higher multiplier means greater strength
+        D:CHAKRA_ENHANCED_STRENGTH_POWER_MULITPLIER=0.6000000238418579
+
+        # deals CORROSION_MIST_DAMAGE_PER_SEC damage per second for 10 seconds to affected entities
+        I:CORROSION_MIST_DAMAGE_PER_SEC=15
+
+        # deals DEEP_FOREST_CONTACT_BASE_DAMAGE x forest size damage on contact; deals DEEP_FOREST_TRAPPED_DAMAGE_PER_SEC damage per second to trapped entity
+        I:DEEP_FOREST_BASE_COOLDOWN=400
+        D:DEEP_FOREST_CONTACT_BASE_DAMAGE=2.0
+        I:DEEP_FOREST_MAX_ACTIVE=4
+        I:DEEP_FOREST_MAX_ACTIVE_PER_PLAYER=1
+        I:DEEP_FOREST_MAX_LEAF_BLOCKS=1500
+        I:DEEP_FOREST_MAX_SEGMENTS=1200
+        D:DEEP_FOREST_TRAPPED_DAMAGE_PER_SEC=6.0
+        I:EARTH_WALL_DURATION=1200
+
+        # False Darkness: each hit deals baseDamage + scaleDamage x power damage
+        D:FALSE_DARKNESS_BASE_DAMAGE=22.0
+        D:FALSE_DARKNESS_CHARGE_DELAY=200.0
+        D:FALSE_DARKNESS_SCALE_DAMAGE=8.0
+
+        # deals FIRE_ANNIHILATION_BASE_DAMAGE x charge damage to every entity in range; range is FIRE_ANNIHILATION_RANGE x charge
+        D:FIRE_ANNIHILATION_BASE_DAMAGE=2.0
+        D:FIRE_ANNIHILATION_RANGE=1.7999999523162842
+
+        # Tsuchigumo clan's Fury: a charge of 20 deals 20 x FURY_BASE_DAMAGE damage to every entity within a 20 block diameter
+        D:FURY_BASE_DAMAGE=5.0
+
+        # goes on cooldown after use for GENJUTSU_COOLDOWN ticks
+        I:GENJUTSU_COOLDOWN=1200
+        I:GENJUTSU_INTON_COOLDOWN=1200
+        I:GENJUTSU_INTON_DURATION=120
+
+        # lasts GREAT_BREAKTHROUGH_DURATION ticks, costs GREAT_BREAKTHROUGH_CHAKRA_COST x charge per use
+        D:GREAT_BREAKTHROUGH_CHAKRA_COST=20.0
+        I:GREAT_BREAKTHROUGH_DURATION=100
+
+        # deals GREAT_FLAME_BASE_DAMAGE x charge damage to hit entity; larger charge delay means slower charge time
+        D:GREAT_FLAME_BASE_DAMAGE=1.5
+        D:GREAT_FLAME_CHARGE_DELAY=30.0
+
+        # Water Release Hydrification: Great Water Arm gives strength effect
+        I:HYDRIFICATION_BIGARM_STRENGTH=6
+
+        # Ice Release Crystal Ice Mirrors base cooldown in ticks. actual cooldown may vary based on user's chakra levels and jutsuXP
+        I:ICE_MIRRORS_BASE_CD=400
+        I:KETSURYUGAN_BLOOD_DECAY_AMOUNT=5
+        I:KETSURYUGAN_BLOOD_DECAY_INTERVAL=60
+        I:KETSURYUGAN_BLOOD_DRAGON_HEAD_INTERVAL=200
+        I:KETSURYUGAN_BLOOD_DRAGON_MAX_BLOOD=100
+        I:KETSURYUGAN_BLOOD_DRAGON_MAX_COUNT=9
+        D:KETSURYUGAN_BLOOD_DRAGON_MAX_DAMAGE=60.0
+        I:KETSURYUGAN_BLOOD_DRAGON_MIN_BLOOD=50
+        I:KETSURYUGAN_BLOOD_DRAGON_MIN_COUNT=4
+        D:KETSURYUGAN_BLOOD_DRAGON_MIN_DAMAGE=30.0
+        I:KETSURYUGAN_BLOOD_PER_MELEE_HIT=5
+        D:KETSURYUGAN_EXPLODING_HUMAN_BLAST_DAMAGE=600.0
+        I:KETSURYUGAN_EXPLODING_HUMAN_BLAST_RADIUS=16
+        I:KETSURYUGAN_EXPLODING_HUMAN_BLOOD_REQUIRED=80
+        I:KETSURYUGAN_EXPLODING_HUMAN_COOLDOWN=800
+        I:KETSURYUGAN_EXPLODING_HUMAN_MARK_DURATION=60
+        D:KETSURYUGAN_EXPLODING_HUMAN_RANGE=2.0
+        I:KETSURYUGAN_GENJUTSU_BASE_DURATION=140
+        I:KETSURYUGAN_OUT_OF_COMBAT_TICKS=160
+
+        # each lightning bolt deals 0 to LASER_CIRCUS_BASE_DAMAGE x (jutsuXP ratio) damage to hit entity; larger charge delay means slower charge time
+        D:LASER_CIRCUS_BASE_DAMAGE=20.0
+        D:LASER_CIRCUS_CHARGE_DELAY=70.0
+
+        # Lava Melting Jutsu: base damage is per hit of each lava entity, larger charge delay means slower charge time
+        D:LAVA_MELTING_JUTSU_BASE_DAMAGE=5.0
+        D:LAVA_MELTING_JUTSU_CHARGE_DELAY=150.0
+
+        # Lava Release Scorching Rocks: each hit creates an explosion of size 1.2 x charge x SCORCHING_ROCKS_EXPLOSION_SCALE
+        D:LAVA_SCORCHING_ROCKS_EXPLOSION_SCALE=1.2000000476837158
+
+        # each disk deals LIGHTNING_RAT_TREMOR_BASE_DAMAGE ~ LIGHTNING_RAT_TREMOR_BASE_DAMAGE x 1.2 damage to hit entity
+        D:LIGHTNING_RAT_TREMOR_BASE_DAMAGE=22.0
+
+        # Kikaichu insect steals PARASITIC_INSECT_CHAKRA_STEAL chakra from target on contact, insect sphere duration in ticks
+        D:PARASITIC_INSECT_CHAKRA_STEAL=50.0
+        I:PARASITIC_INSECT_SPHERE_DURATION=600
+
+        # each hit deals QUICKLIME_BASE_DAMAGE x (jutsuXP ratio)
+        D:QUICKLIME_BASE_DAMAGE=20.0
+
+        # goes on cooldown after use for GENJUTSU_COOLDOWN ticks
+        D:SCORCH_STEAM_KILL_DAMAGE_PER_TICK=2.5
+        D:SCORCH_SUPER_STEAM_BLAST_BASE_DAMAGE=60.0
+
+        # binding duration in ticks
+        I:SHIKIGAMI_PAPER_BIND_DURATION=600
+
+        # Twin Lion Fists is based on the user's max chakra levels when activated. higher multiplier means greater strength; drains chakra from target on hit
+        I:TWIN_LION_FISTS_BASE_COOLDOWN=400
+        D:TWIN_LION_FISTS_DRAIN_CHAKRA_FROM_TARGET=50.0
+        D:TWIN_LION_FISTS_POWER_MULITPLIER=0.4000000059604645
+
+        # lasts UNRIVALED_STRENGTH_BASE_DURATION x charge ticks without the steam armor, wearing steam armor: duration x 3, strength, speed x 1.5
+        I:UNRIVALED_STRENGTH_BASE_DURATION=40
+
+        # each wave deals VACUUM_WAVE_BASE_DAMAGE + charge damage to every entity in range; larger charge delay means slower charge time; set VACUUM_WAVE_BASE_COOLDOWN to 0 to disable CD
+        I:VACUUM_WAVE_BASE_COOLDOWN=40
+        D:VACUUM_WAVE_BASE_DAMAGE=10.0
+        D:VACUUM_WAVE_CHARGE_DELAY=100.0
+
+        # Water Release Water Gun: a charge of 10 deals 10 x WATER_GUN_BASE_DAMAGE damage to hit entity, larger charge delay means slower charge time
+        D:WATER_GUN_BASE_DAMAGE=20.0
+        D:WATER_GUN_CHARGE_DELAY=100.0
+
+        # deals WOOD_BURIAL_BASE_DAMAGE_PER_SEC damage to trapped target per second
+        I:WOOD_BURIAL_BASE_COOLDOWN=400
+        D:WOOD_BURIAL_BASE_DAMAGE_PER_SEC=10.0
+    }
+
+    weapons {
+        # Each release of the sword uses HIRAMEKAREI_CHAKRA_PER_USE chakra stored in the sword; higher multiplier cause more damage when released
+        D:HIRAMEKAREI_CHAKRA_PER_RELEASE=300.0
+        D:HIRAMEKAREI_RELEASED_DAMAGE_MULTIPLIER=1.0
+        D:KABUTOWARI_ATTACK_DAMAGE=32.0
+        D:KIBA_BLADES_ATTACK_DAMAGE=34.0
+        I:KIBA_BLADES_CHARGE_TICKS=8
+        D:KIBA_BLADES_LIGHTNING_DAMAGE_MULTIPLIER=1.0
+        D:KIBA_BLADES_LIGHTNING_POWER=10.0
+        I:KIBA_BLADES_STRIKE_DELAY=15
+        D:NUIBARI_ATTACK_DAMAGE=24.0
+        I:NUIBARI_POISON_AMPLIFIER=1
+        I:NUIBARI_POISON_DURATION=60
+        D:NUIBARI_THROWN_DAMAGE=85.0
+
+        # Each hit steals SAMEHADA_CHAKRA_STEAL chakra from target and heals SAMEHADA_HEAL to user
+        D:SAMEHADA_CHAKRA_STEAL=50.0
+        D:SAMEHADA_HEAL=4.0
+        I:SHIBUKI_STRENGTH_AMPLIFIER=25
+    }
+
+    mobs {
+        S:DEIDARA_DEFAULT_DROP_ITEMS <
+            narutomod:akatsuki_robehelmet=1.30
+            narutomod:akatsuki_robebody=1.30
+            narutomod:ninja_armor_fishnetslegs=1.50
+         >
+        D:DEIDARA_MAX_CHAKRA=7000.0
+        I:DEIDARA_NINJA_LEVEL=120
+        I:DEIDARA_SPAWN_WEIGHT=0
+        S:HIDAN_DEFAULT_DROP_ITEMS <
+            narutomod:akatsuki_robehelmet=1.30
+            narutomod:akatsuki_robebody=1.30
+            narutomod:scythe_hidan=1.99
+         >
+        D:HIDAN_MAX_CHAKRA=7000.0
+        I:HIDAN_NINJA_LEVEL=120
+        I:HIDAN_SPAWN_WEIGHT=0
+        S:ITACHI_DEFAULT_DROP_ITEMS <
+            narutomod:kunai=1.99
+            narutomod:akatsuki_robehelmet=1.30
+            narutomod:akatsuki_robebody=1.30
+         >
+        D:ITACHI_MAX_CHAKRA=7000.0
+        I:ITACHI_NINJA_LEVEL=120
+        I:ITACHI_REAL_CHANCE=10
+        S:ITACHI_REAL_DROP_ITEMS <
+            
+         >
+        B:ITACHI_REAL_MANGEKYO_DROPS=true
+        I:ITACHI_SPAWN_WEIGHT=0
+        S:KISAME_DEFAULT_DROP_ITEMS <
+            narutomod:akatsuki_robehelmet=1.30
+            narutomod:akatsuki_robebody=1.30
+         >
+        B:KISAME_DROP_SAMEHADA=true
+        D:KISAME_MAX_CHAKRA=12000.0
+        I:KISAME_NINJA_LEVEL=140
+        I:KISAME_SPAWN_WEIGHT=0
+        S:KONAN_DEFAULT_DROP_ITEMS <
+            narutomod:akatsuki_robebody=1.30
+         >
+        D:KONAN_MAX_CHAKRA=7000.0
+        I:KONAN_NINJA_LEVEL=120
+        I:KONAN_SPAWN_WEIGHT=0
+        S:SASORI_DEFAULT_DROP_ITEMS <
+            narutomod:akatsuki_robehelmet=1.30
+            narutomod:scroll_hiruko=1.50
+            narutomod:scroll_3rd_kazekage=1.25
+         >
+        D:SASORI_MAX_CHAKRA=7000.0
+        I:SASORI_NINJA_LEVEL=60
+        I:SASORI_SPAWN_WEIGHT=0
+        S:WHITE_ZETSU_DEFAULT_DROP_ITEMS <
+            narutomod:whitezetsuflesh=1.10
+            narutomod:kunai=1.60
+         >
+        D:WHITE_ZETSU_MAX_HEALTH=30.0
+        I:WHITE_ZETSU_SPAWN_WEIGHT=0
+        S:ZABUZA_DEFAULT_DROP_ITEMS <
+            
+         >
+        B:ZABUZA_DROP_KUBIKIRIBOCHO=true
+        D:ZABUZA_MAX_CHAKRA=7000.0
+        I:ZABUZA_NINJA_LEVEL=120
+        I:ZABUZA_SPAWN_WEIGHT=0
+    }
+
+}
+
+
